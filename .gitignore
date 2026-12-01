@@ -54,3 +54,5 @@ Thumbs.db
 /.mvn/
 /mvnw.cmd
 /mvnw
+/independent_test/data/
+/checkpoints/best_model.pth.tar

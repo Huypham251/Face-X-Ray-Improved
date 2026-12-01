@@ -1,0 +1,77 @@
+{
+  "run": "logreg_v2",
+  "exploratory": true,
+  "views": "augmented",
+  "select_on": "unchanged",
+  "features_file": "features_robust.npz",
+  "train_images": 477,
+  "train_rows": 2859,
+  "val_images": 313,
+  "l2_grid": [
+    {
+      "l2": 1e-05,
+      "val_auc": 0.9528665028665029,
+      "val_auc_parts": [
+        0.9528665028665029
+      ]
+    },
+    {
+      "l2": 0.0001,
+      "val_auc": 0.9531941031941032,
+      "val_auc_parts": [
+        0.9531941031941032
+      ]
+    },
+    {
+      "l2": 0.001,
+      "val_auc": 0.955937755937756,
+      "val_auc_parts": [
+        0.955937755937756
+      ]
+    },
+    {
+      "l2": 0.01,
+      "val_auc": 0.9613431613431613,
+      "val_auc_parts": [
+        0.9613431613431613
+      ]
+    },
+    {
+      "l2": 0.1,
+      "val_auc": 0.9625716625716626,
+      "val_auc_parts": [
+        0.9625716625716626
+      ]
+    },
+    {
+      "l2": 1.0,
+      "val_auc": 0.9454135954135954,
+      "val_auc_parts": [
+        0.9454135954135954
+      ]
+    }
+  ],
+  "chosen_l2": 0.1,
+  "val_cutoff": 0.48643584560333475,
+  "val_auc": 0.9625716625716626,
+  "val_at_0_5": {
+    "cutoff": 0.5,
+    "detection_rate": 0.8581081081081081,
+    "false_positive_rate": 0.07272727272727272,
+    "balanced_accuracy": 0.8926904176904177,
+    "tn": 153,
+    "fp": 12,
+    "fn": 21,
+    "tp": 127
+  },
+  "val_at_cutoff": {
+    "cutoff": 0.48643584560333475,
+    "detection_rate": 0.8716216216216216,
+    "false_positive_rate": 0.07878787878787878,
+    "balanced_accuracy": 0.8964168714168713,
+    "tn": 152,
+    "fp": 13,
+    "fn": 19,
+    "tp": 129
+  }
+}
